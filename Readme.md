@@ -1,18 +1,23 @@
 # Grievio
 
 ## Problem
-[gievio is a web app which analyses the reviews and identifies them on predefined lables its sets the prioity orders for them and tells what to do?]
+Companies get many reviews, and urgent complaints can get lost among them.
+Grievio will sort reviews by problem type and mark the ones that need attention first.
 
 ## Input and output
-**Input:** [public reviews]
+**Input:** one app review in English or Hinglish.
 
 **Output:**
-- [ Reviews]
-- [analysed dashboard contain the problems ]
-- [ priorities]
+- One or more labels: booking/payment, refund/cancellation, operator service, customer support, app bug, praise/other
+- Priority: high or normal
+- An "unsure" flag for human review
 
 ## Data
-[we are using synthetic reviews data of 1000 records because scrappins is not allowed for real data but were using similar kind of data]
+We are using 1,000 synthetic reviews because we don't have permission to scrape real ones.
+Results on synthetic data may not hold for real reviews.
+
+## Status
+In progress. No model has been built yet.
 
 ## Note
-[it is connected to redbus but not directly unless we are using real reviews]
+This is an independent project. It is not affiliated with redBus and uses no redBus data.

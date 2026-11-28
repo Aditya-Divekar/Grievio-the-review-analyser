@@ -1,5 +1,18 @@
-Grievio is a web application which checks reviews and act acc to it to solve it tells which teams hould have to operate
+# Grievio
 
-reviews goes in and what type of problem it isa and whom to give attention and priority order is stated 
+## Problem
+[gievio is a web app which analyses the reviews and identifies them on predefined lables its sets the prioity orders for them and tells what to do?]
 
-were using synthtic data because playstore and redbus wont aloowing scraping real data
+## Input and output
+**Input:** [public reviews]
+
+**Output:**
+- [ Reviews]
+- [analysed dashboard contain the problems ]
+- [ priorities]
+
+## Data
+[we are using synthetic reviews data of 1000 records because scrappins is not allowed for real data but were using similar kind of data]
+
+## Note
+[it is connected to redbus but not directly unless we are using real reviews]
